@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Javier Ávila</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:xavierdav006@proton.me;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+      <header class="site-header">
+    <nav class="main-nav">
+      <ul class="nav-links">
+        <li><a href="index.html">Proyectos</a></li>
+        <li><a href="ilustraciones.html">Ilustraciones</a></li>
+        <li><a href="ensayos.html">Ensayos</a></li>
+        <li><a href="contact.html" class="active">Contacto</a></li>
+        <li><a href="about.html">Acerca de</a></li>
+      </ul>
+      <a href="index.html" class="site-title">Javier Ávila</a>
+      <div class="nav-extras">
+        <a href="https://www.instagram.com/javidus64?igsh=MnRtb3E0OWljczk3&utm_source=qr" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://www.youtube.com/@Javidus" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://www.linkedin.com/in/javier-david-%C3%A1vila-cruz-a17b9541a/" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-section">
+      <h1>Contact</h1>
+
+      <p class="contact-intro">
+         invitación a contactar para proyectos, colaboraciones, etc.
+      </p>
+
+      <div class="contact-info">
+        <p>
+          <span class="contact-label">Email:</span>
+          <a href="mailto:xavierdav006@proton.me">xavierdav006@proton.me</a>
+        </p>
+
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <div class="form-field">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" required>
+        </div>
+
+        <div class="form-field">
+          <label for="email">Correo electrónico</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="form-field">
+          <label for="asunto">Asunto</label>
+          <input type="text" id="asunto" name="asunto">
+        </div>
+
+        <div class="form-field">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+        </div>
+
+        <button type="submit" class="form-submit">Enviar mensaje</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Javier Ávila.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
